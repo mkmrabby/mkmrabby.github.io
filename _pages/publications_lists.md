@@ -12,7 +12,7 @@ author_profile: true
 <span style="color:black; font-size:1.1em"><b><a href="https://www.mdpi.com/2624-7402/8/12/511" target="_blank"><font color="Navy" size="4">Tea Leaf Disease Detection in Natural Field Environments Using an Attention-Enhanced ResNet-YOLOv12 Hybrid Network</font></a></b></span><br/>
 Citation: Mojumder, Md Abu Naser, Md Rabiul Karim, Naimur Rahman, Mahmud Hasan, Md Lysuzzaman, Md Ashraful Alam, M. Shahidur Rahman, Md Janibul Alam Soeb, Md Khurram Monir Rabby, and Md Fahad Jubayer. "Tea Leaf Disease Detection in Natural Field Environments Using an Attention-Enhanced ResNet-YOLOv12 Hybrid Network." AgriEngineering 8, no. 12 (2026): 511.<br/>
 <a href="https://www.mdpi.com/2624-7402/8/12/511" target="_blank">[Download Paper]</a> <br/>
-<span style="background-color:#ccffcc; font-size:1em;">Journal: AgriEngineering</span> 
+<span style="background-color:#ccffcc; font-size:1em;">Journal: AgriEngineering, MDPI</span> 
 <br/>
 
 <span style="color:black; font-size:1.1em"><b><a href="https://xplorestaging.ieee.org/document/11788666" target="_blank"><font color="Navy" size="4">Development and Experimental Validation of Kinematic and Dynamic Models for a Humanoid Robot</font></a></b></span><br/>
