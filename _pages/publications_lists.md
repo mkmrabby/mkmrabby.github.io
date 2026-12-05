@@ -9,21 +9,27 @@ author_profile: true
 <span style="font-size:1.25em; color:brown;"><b>Academic Year: 2026</b></span> 
 <br/>
 
-<span style="color:black; font-size:1.1em"><b><a href="https://ieeexplore.ieee.org/abstract/document/9283228" target="_blank"><font color="Navy" size="4">Development and Experimental Validation of Kinematic and Dynamic Models for a Humanoid Robot</font></a></b></span><br/>
-Citation:TBD.<br/>
-<a href="https://ieeexplore.ieee.org/abstract/document/9283228" target="_blank">[Download Paper]</a>
+<span style="color:black; font-size:1.1em"><b><a href="https://www.mdpi.com/2624-7402/8/12/511" target="_blank"><font color="Navy" size="4">Tea Leaf Disease Detection in Natural Field Environments Using an Attention-Enhanced ResNet-YOLOv12 Hybrid Network</font></a></b></span><br/>
+Citation: Mojumder, Md Abu Naser, Md Rabiul Karim, Naimur Rahman, Mahmud Hasan, Md Lysuzzaman, Md Ashraful Alam, M. Shahidur Rahman, Md Janibul Alam Soeb, Md Khurram Monir Rabby, and Md Fahad Jubayer. "Tea Leaf Disease Detection in Natural Field Environments Using an Attention-Enhanced ResNet-YOLOv12 Hybrid Network." AgriEngineering 8, no. 12 (2026): 511.<br/>
+<a href="https://www.mdpi.com/2624-7402/8/12/511" target="_blank">[Download Paper]</a> <br/>
+<span style="background-color:#ccffcc; font-size:1em;">Journal: AgriEngineering</span> 
+<br/>
+
+<span style="color:black; font-size:1.1em"><b><a href="https://xplorestaging.ieee.org/document/11788666" target="_blank"><font color="Navy" size="4">Development and Experimental Validation of Kinematic and Dynamic Models for a Humanoid Robot</font></a></b></span><br/>
+Citation: Rabby, Md Khurram Monir, and Ali Karimoddini. "Development and Experimental Validation of Kinematic and Dynamic Models for a Humanoid Robot." In 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), pp. 6753-6758. IEEE, 2026.<br/>
+<a href="https://xplorestaging.ieee.org/document/11788666" target="_blank">[Download Paper]</a>
 <a href="https://youtu.be/CxIh7nmYrps" target="_blank">[Presentation Video]</a><br/>
 <span style="background-color:#cce5ff; font-size:1em;">Conference: 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)</span> 
 <br/>
 
-<span style="color:black; font-size:1.1em"><b><a href="https://ieeexplore.ieee.org/abstract/document/9283228" target="_blank"><font color="Navy" size="4">Empirical Study of Human Trust and Performance Dynamics in a Human-Multi-Robot Collaborative Environment</font></a></b></span><br/>
-Citation: TBD.<br/>
-<a href="https://ieeexplore.ieee.org/abstract/document/9283228" target="_blank">[Download Paper]</a>
+<span style="color:black; font-size:1.1em"><b><a href="https://xplorestaging.ieee.org/document/11788365" target="_blank"><font color="Navy" size="4">Empirical Study of Human Trust and Performance Dynamics in a Human-Multi-Robot Collaborative Environment</font></a></b></span><br/>
+Citation: Rabby, Md Khurram Monir, Mubbashar Altaf Khan, Tesfamichael Getahun, Steven Xiaochun Jiang, and Ali Karimoddini. "Empirical Study of Human Trust and Performance Dynamics in a Human-Multi-Robot Collaborative Environment." In 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), pp. 4251-4256. IEEE, 2026.<br/>
+<a href="https://xplorestaging.ieee.org/document/11788365" target="_blank">[Download Paper]</a>
 <a href="https://youtu.be/xZPq7Ciavms" target="_blank">[Presentation Video]</a><br/>
 <span style="background-color:#cce5ff; font-size:1em;">Conference: 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)</span> 
 <br/>
 
-<span style="color:black; font-size:1.1em"><b><a href="https://doi.org/10.1039/D6FB00010J" target="_blank"><font color="Navy" size="4">A novel, non-destructive approach for real-time detection of starch gelatinization using YOLO-based deep learning models</font></a></b></span><br/>
+<span style="color:black; font-size:1.1em"><b><a href="https://doi.org/10.1039/D6FB00010J" target="_blank"><font color="Navy" size="4">A Novel, Non-destructive Approach for Real-time Detection of Starch Gelatinization Using YOLO-based Deep Learning Models</font></a></b></span><br/>
 Citation: Jubayer, Md Fahad, Mahmud Hasan, Md Khurram Monir Rabby, Md Mozammel Hoque, Md Masudur Rahman, and Md Abdur Rashid Sarker. "A novel, non-destructive approach for real-time detection of starch gelatinization using YOLO-based deep learning models." Sustainable Food Technology (2026).<br/>
 <a href="https://doi.org/10.1039/D6FB00010J" target="_blank">[Download Paper]</a> <br/>
 <span style="background-color:#ccffcc; font-size:1em;">Journal: Sustainable Food Technology, Royal Society of Chemistry</span> 
