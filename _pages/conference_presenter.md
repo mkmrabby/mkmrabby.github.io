@@ -8,11 +8,11 @@ author_profile: true
 <span style="font-size:1.25em; color:brown;"><b>Academic Year: 2026</b></span> 
 
 <span style="color:black; font-size:1.1em"><b><font color="Navy" size="4">Topic: Development and Experimental Validation of Kinematic and Dynamic Models for a Humanoid Robot</font></b></span><br/>
-Venue: IEEE International Conference on Systems, Man, and Cybernetics (SMC) (2020), Bellevue, WA, USA.
+Venue: IEEE International Conference on Systems, Man, and Cybernetics (SMC) (2026), Bellevue, WA, USA.
 <br/>
 
 <span style="color:black; font-size:1.1em"><b><font color="Navy" size="4">Topic: Empirical Study of Human Trust and Performance Dynamics in a Human-Multi-Robot Collaborative Environment</font></b></span><br/>
-Venue: IEEE International Conference on Systems, Man, and Cybernetics (SMC) (2020), Bellevue, WA, USA.
+Venue: IEEE International Conference on Systems, Man, and Cybernetics (SMC) (2026), Bellevue, WA, USA.
 <br/>
 
 <br/>
